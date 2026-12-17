@@ -16,6 +16,15 @@
         "UMS-6": "gmofejw40q7",
         "ICR-OM": "gmogoupbuqu"
       }
+    },
+    "schedule-prod": {
+      "base_url": "https://scheduler.umsbd.net",
+      "timezone": "Asia/Dhaka",
+      "request_timeout": 30,
+      "rate_limit_delay_ms": 100,
+      "groups": {
+        "All Servers": "allgrp"
+      }
     }
   }
 }
